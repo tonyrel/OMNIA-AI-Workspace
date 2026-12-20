@@ -1,0 +1,7 @@
+[project]
+name = "omnia"
+version = "0.0.0"
+description = "OMNIA AI Workspace (Phase 1 in progress)"
+requires-python = ">=3.12"
+# Dependencies are intentionally NOT pinned yet. They are locked with hashes in Phase 1 step 1.1.
+dependencies = ["cryptography"]
